@@ -6,6 +6,7 @@
     mouse = true;
     keyMode = "vi";
     focusEvents = true;
+    terminal = "tmux-256color";
 
     extraConfig = ''
       # Vim-style pane navigation
