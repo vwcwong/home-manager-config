@@ -29,6 +29,9 @@
       bind-key -T copy-mode-vi v send-keys -X begin-selection
       bind-key -T copy-mode-vi y send-keys -X copy-selection-and-cancel
 
+      # Keep mouse selections highlighted until copied with y
+      unbind -T copy-mode-vi MouseDragEnd1Pane
+
       # Status bar
       set -g status-position bottom
       set -g status-interval 5
