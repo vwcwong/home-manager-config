@@ -32,8 +32,8 @@ Be concise. Default to dot points over prose:
 
 ## Scope Discipline
 
-Avoid scope creep at all costs. Produce the minimum change that solves the
-stated problem to a high standard, and stop there:
+Keep changes to the minimum that solves the stated problem to a high standard,
+and stop there:
 
 - Don't refactor, rename, reformat, or tidy nearby code just because it is
   adjacent to the change and could be improved.
