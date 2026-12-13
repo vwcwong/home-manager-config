@@ -41,6 +41,7 @@ in
       outputStyle = "Concise";
       theme = "dark";
       agentPushNotifEnabled = true;
+      remoteControlAtStartup = true;
 
       hooks = {
         SessionEnd = commandHook extractConventions "extract-conventions";
