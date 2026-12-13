@@ -8,8 +8,8 @@ and Linux (`x86_64-linux`).
 - `flake.nix`: inputs and the single `homeConfigurations.<user>` output.
   Tracks nixpkgs-unstable and Home Manager master.
 - `home.nix`: packages and module imports.
-- `modules/*.nix`: one module per program (Claude Code, direnv, Git, tmux, Zed,
-  Zsh).
+- `modules/*.nix`: one module per program (Claude Code, direnv, Git, SSH, tmux,
+  Zed, Zsh).
 - `modules/claude/`: files behind `modules/claude.nix`. `CLAUDE.md` becomes the
   global `~/.claude/CLAUDE.md`. Hook scripts live in separate `.sh` files so
   `writeShellApplication` can shellcheck them at build time.
