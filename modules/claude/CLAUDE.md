@@ -61,15 +61,8 @@ ceremony for every edit.
 - **Naming**: use the feature/fix name in kebab-case (e.g. `fix-auth`,
   `add-dark-mode`). This makes `git worktree list` readable and the branch name
   meaningful.
-- **In-place commits**: branch first if committing in place on the default branch.
 - **After implementation**: commit changes inside the worktree, then either open a PR
   or ask the user how they want to merge. Do not merge manually without asking.
-- **Exiting**: use `ExitWorktree` with `action: "keep"` when work is done or paused
-  (preserves the branch for review/PR). Use `action: "remove"` only if the user
-  explicitly abandons the work.
-- **Agents**: spawning an Agent with `isolation: "worktree"` is for fully delegated
-  tasks, not inline work. For interactive sessions where you make changes yourself,
-  use `EnterWorktree` directly.
 
 ## Development Preferences
 
